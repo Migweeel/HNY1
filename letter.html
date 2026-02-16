@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>untoldcoding</title>
+    <link
+      href="https://fonts.googleapis.com/css?family=VT323"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="lt.css" />
+  </head>
+  <body>
+    <div class="textCont"></div>
+    <div class="song">
+      <div class="title">Tap to Play Sound</div>
+      <div class="player">
+        <audio
+          class="audio"
+          src="bwy.mp3"
+          autoplay
+          type="audio"
+          loop=""
+        ></audio>
+      </div>
+    </div>
+    <footer>
+      <a
+        href="https://www.instagram.com/untoldcoding/"
+        target="_blank"
+        alt="Ivan Oung's Gmail"
+        >UntoldCoding</a
+      >
+    </footer>
+    <script>
+const text = "Happy Valentines !!! hahahaha sorry kung nalate, gusto ko lang sabihin na sobrang thankful ko na nakilala kita at, ccherish ko to panghabang buhay yung mga memories nating dalawa. sana hayaan mo pa ako matutunan pano eexpress yung sarili ko, ipakita kung gano tlaga kita ka gusto. basta hanggat kailangan mo ko nandito lng me at kung papalarin gaya nga nung sabi sa kanta, I JUST WANNA BE WITH YOU EVERY SINGLE DAY FOR THE REST OF OUR LIVES, 'TILL THE DAY THAT WE DIE. wala yun lng happy valentines ulit. P.S hirap pla gawin neto kala ko saglit lng HAHAHAHAHA see you mamaya MISS YOU NA!!! ";
+const paragraph = text.split("");
+let i = 0;
+
+function dashOut(arr) {
+  if (i < arr.length) {
+    document.querySelector(".textCont").textContent += arr[i];
+    i++;
+    setTimeout(() => {
+      dashOut(arr);
+    }, interval(arr[i - 1]));
+  }
+}
+
+function interval(letter) {
+  if (letter === "." || letter === "," || letter === ";") {
+    return Math.random() * 500 + 500;
+  }
+  return Math.random() * 130 + 30;
+}
+
+dashOut(paragraph);
+</script>
+
+    </script>
+  </body>
+</html>
