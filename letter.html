@@ -15,29 +15,19 @@
     <div class="song">
       <div class="title">Tap to Play Sound</div>
       <div class="player">
-        <audio
-          class="audio"
-          src="bwy.mp3"
-          autoplay
-          type="audio"
-          loop=""
-        ></audio>
+         <audio id="bgMusic" src="bwy.mp3" loop></audio>
       </div>
+      <div class="song" style="--song-top: 380px;">
+  <button id="playBtn" class="play-button">🎵 Tap to Play Music</button>
+</div>
     </div>
-    <footer>
-      <a
-        href="https://www.instagram.com/untoldcoding/"
-        target="_blank"
-        alt="Ivan Oung's Gmail"
-        >UntoldCoding</a
-      >
-    </footer>
+
     <script>
 const text = "Happy Valentines !!! hahahaha sorry kung nalate, gusto ko lang sabihin na sobrang thankful ko na nakilala kita at, ccherish ko to panghabang buhay yung mga memories nating dalawa. sana hayaan mo pa ako matutunan pano eexpress yung sarili ko, ipakita kung gano tlaga kita ka gusto. basta hanggat kailangan mo ko nandito lng me at kung papalarin gaya nga nung sabi sa kanta, I JUST WANNA BE WITH YOU EVERY SINGLE DAY FOR THE REST OF OUR LIVES, 'TILL THE DAY THAT WE DIE. wala yun lng happy valentines ulit. P.S hirap pla gawin neto kala ko saglit lng HAHAHAHAHA see you mamaya MISS YOU NA!!! ";
 const paragraph = text.split("");
 let i = 0;
 
-function dashOut(arr) {
+function dashOut(arr) { 
   if (i < arr.length) {
     document.querySelector(".textCont").textContent += arr[i];
     i++;
@@ -55,8 +45,23 @@ function interval(letter) {
 }
 
 dashOut(paragraph);
+
 </script>
 
+    </script>
+    <script>
+        const audio = document.getElementById("bgMusic");
+const btn = document.getElementById("playBtn");
+
+btn.addEventListener("click", () => {
+  if (audio.paused) {
+    audio.play();
+    btn.textContent = "🔊 Music Playing";
+  } else {
+    audio.pause();
+    btn.textContent = "🎵 Tap to Play Music";
+  }
+});
     </script>
   </body>
 </html>

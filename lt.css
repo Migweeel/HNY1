@@ -91,3 +91,50 @@ footer > a {
 .pause {
   cursor: pointer;
 }
+
+.play-button {
+  background-color: #285685;
+  color: #ffc765;
+  font-size: 1.2em;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+  transition: transform 0.2s ease;
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 9999;
+}
+
+.play-button:active {
+  transform: scale(0.95);
+}
+.song {
+  display: flex;
+  justify-content: center;   
+  align-items: center;       
+  position: fixed;
+  top: var(--song-top, 50%);  /* adjustable via --song-top */
+  left: 60%;
+  transform: translate(-50%, -50%);
+  z-index: 9999;
+}
+
+.play-button {
+  background-color: #285685;
+  color: #ffc765;
+  font-size: 1.2em;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+  transition: transform 0.2s ease;
+}
+
+.play-button:active {
+  transform: scale(0.95);
+}
+
